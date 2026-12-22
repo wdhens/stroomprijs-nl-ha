@@ -27,3 +27,6 @@ a home battery report (does a battery pay off on your usage?) are on https://str
 and https://strawberryking.synology.me/energie/thuisbatterij-na-saldering.
 
 Data: Energy-Charts (Fraunhofer ISE) CC BY 4.0. Not financial advice. Prices are day-ahead market prices, excluding energy tax and supplier margin.
+
+## Tell me what you'd use
+Which extras would you actually use (hourly forecast, "start in X minutes" notification, per-device advice)? Vote in https://github.com/wdhens/stroomprijs-nl-ha/issues/1
